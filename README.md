@@ -50,7 +50,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/live-people-counter.git
+git clone https://github.com/Dumee-25/Live_people_counter.git
 cd live-people-counter
 
 # 2. Create and activate a virtual environment
